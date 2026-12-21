@@ -1,6 +1,6 @@
 # 雅思词汇真经 · 第 9 章 娱乐运动
 
-[开始阅读](https://tabi-shiori.github.io/wildwords-reading/ielts-ch9/) · [离线单文件](https://tabi-shiori.github.io/wildwords-reading/ielts-ch9/offline.html) · [上一期 · 语言演化](https://tabi-shiori.github.io/wildwords-reading/ielts-ch8/)
+[开始阅读](https://tabi-shiori.github.io/wildwords-reading/ielts-ch9/) · [离线单文件](https://tabi-shiori.github.io/wildwords-reading/ielts-ch9/offline.html) · [接着读下篇 · 第 116–122 页](https://tabi-shiori.github.io/wildwords-reading/ielts-ch9b/) · [上一期 · 语言演化](https://tabi-shiori.github.io/wildwords-reading/ielts-ch8/)
 
 本期覆盖第 110–115 页的 **82 个主词条**。每篇 250 个英文词，只保留一版，分为 A、B、C 三段。三篇都可以带着同一个问题读下去。眼前的证据究竟能支持多大的结论？
 
