@@ -1,6 +1,6 @@
 # 雅思词汇真经 · 第 9 章 娱乐运动（下篇）
 
-[开始阅读](https://tabi-shiori.github.io/wildwords-reading/ielts-ch9b/) · [打开离线单文件](https://tabi-shiori.github.io/wildwords-reading/ielts-ch9b/offline.html) · [返回上篇 · 第 110–115 页](https://tabi-shiori.github.io/wildwords-reading/ielts-ch9/)
+[开始阅读](https://tabi-shiori.github.io/wildwords-reading/ielts-ch9b/) · [打开离线单文件](https://tabi-shiori.github.io/wildwords-reading/ielts-ch9b/offline.html) · [返回上篇 · 第 110–115 页](https://tabi-shiori.github.io/wildwords-reading/ielts-ch9/) · [下一章 · 物品材料](https://tabi-shiori.github.io/wildwords-reading/ielts-ch10/)
 
 第 116–122 页共有 **94 个主词条**，从 *tone* 到 *bow*。三篇文章各 250 词，都只分 A、B、C 三段。从音乐厅到球场，再到湖边的营地，三篇都在问同一个问题——手上的证据能支持多大的结论？
 
