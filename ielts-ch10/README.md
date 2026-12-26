@@ -2,6 +2,8 @@
 
 [开始阅读](https://tabi-shiori.github.io/wildwords-reading/ielts-ch10/) · [查完整词表](https://tabi-shiori.github.io/wildwords-reading/ielts-ch10/#words) · [听音辨义](https://tabi-shiori.github.io/wildwords-reading/ielts-ch10/#sense) · [六页词表 PDF](https://tabi-shiori.github.io/wildwords-reading/ielts-ch10/vocabulary.pdf) · [离线网页](https://tabi-shiori.github.io/wildwords-reading/ielts-ch10/offline.html)
 
+[继续学习第 130–133 页的 63 个词 →](https://tabi-shiori.github.io/wildwords-reading/ielts-ch10b/)
+
 ## 从书上的一行，到句子里的一个意思
 
 本期收录第 124 至 129 页的 **89 个主词条**，从 *stuff* 到 *bucket*。点开正文高亮词，先看「书中全义」，再看「文中义」和原句。同一个词有多种词性时分行列出。词表、复习翻面、答题解析和 PDF 共用这 110 行词性和释义，保留地域标注、括号限定与书中列出的其他写法。
