@@ -4,6 +4,8 @@
 
 第 130–133 页的 **63 个词**从 *pail* 到 *durable*。读到高亮词时点一下，就能按词性查常用义、听读音、回看原句。比如 [lead](https://tabi-shiori.github.io/wildwords-reading/ielts-ch10b/?word=lead#words) 在 *traces of lead* 里指“铅”，读 /led/。换成 *take the lead*，就指“领先”，读 /liːd/。
 
+[继续学习第 11 章「时尚潮流」第 136–143 页的 113 个词 →](https://tabi-shiori.github.io/wildwords-reading/ielts-ch11/)
+
 ## 按页复习
 
 | 页码 | 词数 | 起止词 | 试一试 |
