@@ -4,18 +4,19 @@
 
 九张报纸头版，九位戴着同款草帽的女士。照片里有什么细节，能让记者重新考虑“宽帽檐又流行了”这个判断？
 
-## 四篇精读
+## 三篇精读
 
-每篇 200 词，分 A、B、C 三段。先通读，再点高亮词查看它在原句中的含义。可按段听读、显示译文，或遮住目标词回忆。四篇覆盖第 136–143 页从 *fashion* 到 *slight* 的 **113 个词**。
+三篇共 800 词，覆盖第 136–143 页从 *fashion* 到 *slight* 的 **113 个目标词**。每篇按 A、B、C 三段展开。先通读，再点高亮词查看它在原句中的含义。可以按段听读、显示译文，也可以遮住目标词，试着从上下文回忆。
 
-| 短文 | 新词 | 阅读线索 | 听力练习 |
-| --- | ---: | --- | --- |
-| [Nine Front Pages](https://tabi-shiori.github.io/wildwords-reading/ielts-ch11/?story=hat) | 28 | 帽檐上的缺口说明了什么？ | [比较人数与占比](https://tabi-shiori.github.io/wildwords-reading/ielts-ch11/?story=hat#lab) |
-| [The Countess Takes a Bow](https://tabi-shiori.github.io/wildwords-reading/ielts-ch11/?story=pearls) | 29 | 伯爵夫人的项链什么时候变成了手链？ | [从重音和词尾辨别词性](https://tabi-shiori.github.io/wildwords-reading/ielts-ch11/?story=pearls#lab) |
-| [Before Breakfast](https://tabi-shiori.github.io/wildwords-reading/ielts-ch11/?story=ward) | 28 | 梅在医院十分钟能穿好衣服，为什么回家后赶不上早饭？ | [听请求，选出下一步](https://tabi-shiori.github.io/wildwords-reading/ielts-ch11/?story=ward#lab) |
-| [What the Fold Kept](https://tabi-shiori.github.io/wildwords-reading/ielts-ch11/?story=silk) | 28 | 折边里藏着一段绣线，修复师为什么仍把原色一栏留空？ | [区分证据与推断](https://tabi-shiori.github.io/wildwords-reading/ielts-ch11/?story=silk#lab) |
+| 短文 | 正文词数 | 目标词数 | 阅读线索 | 听力练习 |
+| --- | ---: | ---: | --- | --- |
+| [Nine Front Pages](https://tabi-shiori.github.io/wildwords-reading/ielts-ch11/?story=hat) | 260 | 38 | 为什么记者找来一张开门前的照片？ | [比较人数与占比](https://tabi-shiori.github.io/wildwords-reading/ielts-ch11/?story=hat#lab) |
+| [The Countess Takes a Bow](https://tabi-shiori.github.io/wildwords-reading/ielts-ch11/?story=pearls) | 264 | 38 | 挪动一颗纽扣和变出一条手链有什么联系？ | [从重音和词尾辨别词性](https://tabi-shiori.github.io/wildwords-reading/ielts-ch11/?story=pearls#lab) |
+| [What the Fold Kept](https://tabi-shiori.github.io/wildwords-reading/ielts-ch11/?story=silk) | 276 | 37 | 一幅童画能帮修复师认出披肩，为什么却定不了原色？ | [区分证据与推断](https://tabi-shiori.github.io/wildwords-reading/ielts-ch11/?story=silk#lab) |
 
-每篇有 6 道阅读判断题和 6 道听力题。交卷后能回看原文依据，听力可慢放、看文本或只重练错题。前两篇建议难度为 C1，后两篇标为 C1+，表示在 C1 基础上增加了推断和长句理解的要求。难度仅供选读参考。故事和练习数据均为原创虚构内容，延伸阅读见各篇末尾。
+每篇有 8 道阅读判断题和 8 道听力题，最后两道听力题练习听懂日常请求。阅读交卷后可回看原文依据，听力可慢放、查看文本或只重练错题。综合测验中的词义题轮换 3 套，覆盖全部 113 词。
+
+前两篇建议难度为 C1，第三篇标为 C1+，需要结合不同段落的线索衡量证据。难度仅供选读参考。故事和练习数据均为虚构，延伸阅读见各篇末尾。
 
 ## 按页复习
 
@@ -34,7 +35,7 @@
 
 ## 离线学习与复习进度
 
-页首「离线版」可下载独立网页，内含 580 条英式英语合成录音，覆盖 116 个单词读音、113 个例句、295 组搭配、12 段正文、24 道听力题和 20 个写作示范句。打印词表共 7 页，第 142、143 页合排，页脚可跳到对应的在线词表。
+页首「离线版」可下载独立网页，内含 577 条英式英语合成录音，覆盖 116 个单词读音、113 个例句、295 组搭配、9 段正文、24 道听力题和 20 个写作示范句。打印词表共 7 页，第 142、143 页合排，页脚可跳到对应的在线词表。
 
 进度按章节保存在当前浏览器。在「间隔复习」导出本章记录，再到另一台设备或本章离线版导入，即可接着复习。
 
